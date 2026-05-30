@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Летающий дракончик — избегай препятствий!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div>
+    <div class="game-container">
+        <canvas id="gameCanvas" width="800" height="450"></canvas>
+        <div class="info-panel">
+            <div class="score-box">🐉 ОЧКИ: <span id="scoreValue">0</span></div>
+            <div class="controls">
+                <span>⬆️ ВВЕРХ (W / ↑)</span>
+                <span>⬇️ ВНИЗ (S / ↓)</span>
+                <button id="resetButton">🔥 ЗАНОВО</button>
+            </div>
+        </div>
+        <div class="lane-hint">
+            <span>🐉 ПОЛОСА 1 (ВЕРХ)</span>
+            <span>🐉 ПОЛОСА 2 (СЕРЕДИНА)</span>
+            <span>🐉 ПОЛОСА 3 (НИЗ)</span>
+        </div>
+        <div style="text-align: center; margin-top: 12px; font-size: 12px; color: #b9d6b2;">⚠️ ЛЕТИ СЛЕВА НАПРАВО, НЕ ВРЕЖЬСЯ В ПРЕПЯТСТВИЯ!</div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
